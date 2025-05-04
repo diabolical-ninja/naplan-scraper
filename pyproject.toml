@@ -7,9 +7,11 @@ authors = ["Yass Eltahir <yeltahir@gmail.com>"]
 [tool.poetry.dependencies]
 python = "^3.9"
 pandas = "^2.1.3"
-playwright = "^1.40.0"
 beautifulsoup4 = "^4.12.2"
 openpyxl = "^3.1.2"
+selenium-recaptcha-solver = "^1.9.0"
+tqdm = "^4.67.1"
+geopandas = "^1.0.1"
 
 [tool.poetry.dev-dependencies]
 
