@@ -1,0 +1,17 @@
+{
+  "response": {
+    "PageDisplayYears": [
+      {"Aspect": "Profile", "SML_ID": 44513, "CAL_YR": 2024},
+      {"Aspect": "Profile", "SML_ID": 44513, "CAL_YR": 2025},
+      {"Aspect": "Profile", "SML_ID": 44513, "CAL_YR": 2013},
+      {"Aspect": "NAPLAN", "SML_ID": 44513, "CAL_YR": 2019},
+      {"Aspect": "NAPLAN", "SML_ID": 44513, "CAL_YR": 2021},
+      {"Aspect": "Attendance", "SML_ID": 44513, "CAL_YR": 2024},
+      {"Aspect": "Finance", "SML_ID": 44513, "CAL_YR": 2023},
+      {"Aspect": "Unknown", "SML_ID": 44513, "CAL_YR": 2025}
+    ],
+    "Results": [
+      {"SML_ID": 44513, "CAL_YR": 2021, "Value": 500}
+    ]
+  }
+}

@@ -5,6 +5,7 @@ proxy_list*.txt
 school-location-2008-2022.xlsx
 *.txt
 *.crt
+data/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
